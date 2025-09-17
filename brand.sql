@@ -44,8 +44,6 @@ CREATE TABLE `admin` (
 -- Dumping data for table `admin`
 --
 
-INSERT INTO `admin` (`id`, `username`, `email`, `password`, `profile_image`, `instagram`, `facebook`, `whatsapp`, `created_at`, `updated_at`) VALUES
-(1, 'admin', 'admin@example.com', '$2y$12$oKr00aK4pVNMfkHEjDqACu2DaPVayppxP0nuiZBGGFjbD4JdBvMlO', 'profile_images/i0GOn98Yd2qtqqqfYxMQLyDmfEqgdh6y0knQt2TW.png', 'https://help.instagram.com/372819389498306', 'https://help.instagram.com/372819389498306', '1234567890', '2025-07-23 13:28:09', '2025-07-27 00:08:10');
 
 -- --------------------------------------------------------
 
